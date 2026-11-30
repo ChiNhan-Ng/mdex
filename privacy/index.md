@@ -1,0 +1,68 @@
+---
+title: Privacy Policy
+lang: en
+---
+
+# Privacy Policy — MdEX - MarkdownEx
+
+Effective date: 30 November 2026 · Publisher: LoveMyApp · Contact: [GitHub Issues](https://github.com/ChiNhan-Ng/mdex/issues) · [Tiếng Việt](vi)
+
+## 1. Summary
+
+- MdEX has **no telemetry**, **no account of its own** and no ads. The publisher receives no data from the app.
+- **MdEX does not send the content of your files anywhere.** The data MdEX stores is on your PC.
+- Reading and writing work offline.
+
+## 2. Network use
+
+MdEX uses the network in only two cases:
+
+1. **Remote images, when you allow them.** Images with an internet address are blocked by default. You can allow them once, always for one file, or for all files in Settings. The image is then loaded from the server that hosts it; like any website, that server can see your IP address, basic browser information and the image address. MdEX does not send your file content to it. You can block images again in Settings.
+2. **The Microsoft Store.** Windows and the Microsoft Store check the licence, supply the price and handle the "Full version" purchase. The purchase dialog is Microsoft's; MdEX neither receives nor stores payment details and only learns whether you hold a licence. Microsoft processes data under its own policies. Updates come through the Microsoft Store.
+
+The 15-day trial needs no network or sign-in: MdEX sends nothing to start or track it.
+
+External links you click open in your default browser. MdEX displays content with Microsoft Edge WebView2, a Windows component provided by Microsoft under Microsoft's terms. HTML files you export keep the addresses of remote images, so a browser that opens such a file may load them.
+
+MdEX sends no crash reports or usage statistics and has no updater of its own.
+
+## 3. Data stored on your PC
+
+| Data | Location | Contents |
+|---|---|---|
+| Settings | The app's private data | Theme, fonts, language, interface size, export options, recent colours, your custom CSS and its path, when the licence notice was last closed, paths of files allowed to load remote images |
+| Recent files | Same | Path, name, last opened, scroll position, last mode, pins |
+| Session | Same | Window/pane layout, open files, scroll positions, zoom |
+| Backups | Same | Unsaved document content, for recovery after a sudden shutdown; removed when you save or choose "Don't save" |
+| **Trial and licence** | Same | When the trial started; the latest time the app has seen (so turning the clock back does not extend the trial); the last licence check result (for offline use). No payment details |
+| Fallback annotations | Same | Annotations for files in folders that cannot be written to |
+| WebView2 data | Same | Technical data and cache of the display component |
+| **`.mdpx` file** | Next to the `.md` file, hidden by default | Pinned terms, colours, comments, and text excerpts used to find a comment's place again |
+| Images you paste/drop | An `assets` folder beside the `.md` file (name configurable) | Images you deliberately add |
+| Files you save or export | Where you choose | `.md`, PDF, DOCX, HTML |
+
+**About `.mdpx`:** in the default mode the content is encrypted with a key shared by every copy of MdEX, to avoid casual reading or editing and to detect damage. **This is not a security measure**: anyone with MdEX can open it. You can set a password for an individual file; MdEX does not store that password in readable form and cannot recover it. Sending someone both the `.md` and the `.mdpx` shares your annotations.
+
+MdEX does not write to a `.md` file unless you save or turn on autosave. The end of the trial removes no annotation or file; existing annotations stay viewable.
+
+## 4. Sharing
+
+The publisher holds no data of yours to share or sell. Third parties are involved only as described in section 2: servers of images you allow, and Microsoft. Microsoft may give the publisher aggregated Store figures (installs, purchases) under Microsoft's policies; those do not come from MdEX's code.
+
+## 5. Seeing and deleting data
+
+- Remove items from the recent list; delete comments and highlighted terms in the app (after the trial, changing or deleting annotations in the app needs the Full version). Without buying, you can still delete all annotations of a file by deleting its `.mdpx` file (you may need to show hidden files).
+- **Uninstall MdEX** (Windows → Apps): Windows removes the app's private data, including unsaved backups and fallback annotations. Your files, images, exports and `.mdpx` files beside documents stay.
+- Purchases: managed in your Microsoft account.
+
+## 6. Children
+
+The publisher collects no personal data from anyone through the app, including children.
+
+## 7. Changes
+
+If data handling changes, this policy is updated before that version is released, with a new effective date.
+
+## 8. Contact
+
+LoveMyApp · [https://github.com/ChiNhan-Ng/mdex/issues](https://github.com/ChiNhan-Ng/mdex/issues) (public; do not post personal information there)
