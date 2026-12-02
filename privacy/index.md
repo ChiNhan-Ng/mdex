@@ -5,7 +5,7 @@ lang: en
 
 # Privacy Policy — MdEX - MarkdownEx
 
-Effective date: 1 December 2026 · Publisher: LoveMyApp · Contact: [GitHub Issues](https://github.com/ChiNhan-Ng/mdex/issues) · [Tiếng Việt](vi) · [日本語](ja)
+Effective date: 2 December 2026 · Publisher: LoveMyApp · Contact: [GitHub Issues](https://github.com/ChiNhan-Ng/mdex/issues) · [Tiếng Việt](vi) · [日本語](ja)
 
 ## 1. Summary
 
@@ -30,7 +30,7 @@ MdEX sends no crash reports or usage statistics and has no updater of its own.
 
 | Data | Location | Contents |
 |---|---|---|
-| Settings | The app's private data | Theme, fonts, language, interface size, export options, recent colours, recent comment tags (up to 50, used as suggestions; not recorded from password-protected annotations), the colours you give to tags (the tag is kept as a hash, not as text), your display name for comments if you set one, your custom CSS and its path, your title bar art choice and a reduced copy of the picture you chose for it, when the licence notice was last closed, paths of files allowed to load remote images, folders you recently searched in (up to 8) |
+| Settings | The app's private data | Theme, fonts, language, interface size, export options, recent colours, recent comment tags (up to 50, used as suggestions; not recorded from password-protected annotations), the colours you give to tags (the tag is kept as a hash, not as text), your display name for comments if you set one, your custom CSS and its path, your title bar art choice and a reduced copy of the picture you chose for it, when the licence notice was last closed, paths of files allowed to load remote images, folders you recently searched in (up to 8), whether the `mdex-cli` command is turned on |
 | Recent files | Same | Path, name, last opened, scroll position, last mode, pins |
 | Session | Same | Window/pane layout, open files, scroll positions, zoom, the folder and file-name filter last used to search many files. Search terms and results are not stored |
 | Backups | Same | Unsaved document content, for recovery after a sudden shutdown; removed when you save or choose "Don't save" |
@@ -40,14 +40,17 @@ MdEX sends no crash reports or usage statistics and has no updater of its own.
 | Trusted files | Same | For each file from the internet for which you chose "Trust this file": its path and a checksum (SHA-256) of the file and of its annotation file. Can be cleared in Settings → Privacy |
 | Annotations that had a password | Same | Path and identifier of documents whose annotations had a password, to warn you if the annotation file is replaced by one without a password. No passwords |
 | Matplotlib chart results | Same | The figures and text produced by the code in a `matplotlib` block when you press Run, so that reopening does not run it again (up to 200 MB). The code runs on your PC, in an isolated environment without network. Can be deleted in Settings → Display |
+| `mdex-cli` log | Same | For each time another program runs the `mdex-cli` command: the time, the command, the document path, how many operations were applied and rejected, and the exit code. No comment content. The latest 500 entries are kept. Can be cleared in Settings → General |
 | WebView2 data | Same | Technical data and cache of the display component |
-| **`.mdpx` file** | Next to the `.md` file (can be hidden in Settings) | Pinned terms, colours, comments and replies, each writer's display name (if they set one), comment tags, and text excerpts used to find a comment's place again |
+| **`.mdpx` file** | Next to the `.md` file (can be hidden in Settings) | Pinned terms, colours, comments and replies, each writer's display name (if they set one), comment tags, and text excerpts used to find a comment's place again; for changes made through `mdex-cli`, a hash of each operation's identifier and the time it was applied (up to 1,000), so that running the same command again does not add the same item twice |
 | Images you paste/drop | An `assets` folder beside the `.md` file (name configurable) | Images you deliberately add |
 | Files you save or export | Where you choose | `.md`, PDF, DOCX, HTML |
 
 **About `.mdpx`:** in the default mode the content is encrypted with a key shared by every copy of MdEX, to avoid casual reading or editing and to detect damage. **This is not a security measure**: anyone with MdEX can open it. You can set a password for an individual file; MdEX does not store that password in readable form and cannot recover it. Sending someone both the `.md` and the `.mdpx` shares your annotations.
 
 **About the display name:** if you set a "Display name in comments", that name is written to the `.mdpx` file on your computer, in each comment and reply you write, and goes with the file when you share it. MdEX does not take your Windows account name, does not verify this name and does not send it anywhere. Changing or removing the name does not change what you already wrote.
+
+**About `mdex-cli`:** MdEX includes a command, `mdex-cli`, that lets other programs on your PC read the comments and pinned terms of a document and add comments and replies. **It is off until you turn it on** in Settings → General. While it is on, any program running under your Windows account can read that content, together with the text excerpts and position of each comment, and can add comments; such a program may send what it reads elsewhere, under its own terms, not MdEX's. `mdex-cli` itself does not use the network and never changes your `.md` file. Items it adds carry the author name the calling program supplies, which MdEX does not verify. It does not work on password-protected annotations.
 
 MdEX does not write to a `.md` file unless you save or turn on autosave. The end of the trial removes no annotation or file; existing annotations stay viewable.
 
@@ -57,7 +60,7 @@ The publisher holds no data of yours to share or sell. Third parties are involve
 
 ## 5. Seeing and deleting data
 
-- Remove items from the recent list; clear recent comment tags and recently searched folders (Settings → Privacy); delete comments and highlighted terms in the app (after the trial, changing or deleting annotations in the app needs the Full version). Without buying, you can still delete all annotations of a file by deleting its `.mdpx` file (you may need to show hidden files).
+- Remove items from the recent list; clear recent comment tags and recently searched folders (Settings → Privacy); delete comments and highlighted terms in the app (after the trial, changing or deleting annotations in the app needs the Full version). Without buying, you can still delete all annotations of a file by deleting its `.mdpx` file (you may need to show hidden files). You can also clear the `mdex-cli` log and turn the command off (Settings → General).
 - **Uninstall MdEX** (Windows → Apps): Windows removes the app's private data, including unsaved backups and fallback annotations. Your files, images, exports and `.mdpx` files beside documents stay.
 - Purchases: managed in your Microsoft account.
 
