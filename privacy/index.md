@@ -5,7 +5,7 @@ lang: en
 
 # Privacy Policy — MdEX - MarkdownEx
 
-Effective date: 1 December 2026 · Publisher: LoveMyApp · Contact: [GitHub Issues](https://github.com/ChiNhan-Ng/mdex/issues) · [Tiếng Việt](vi)
+Effective date: 1 December 2026 · Publisher: LoveMyApp · Contact: [GitHub Issues](https://github.com/ChiNhan-Ng/mdex/issues) · [Tiếng Việt](vi) · [日本語](ja)
 
 ## 1. Summary
 

@@ -6,7 +6,7 @@ permalink: /privacy/vi
 
 # Chính sách quyền riêng tư — MdEX - MarkdownEx
 
-Ngày hiệu lực: 01/12/2026 · Nhà phát hành: LoveMyApp · Liên hệ: [GitHub Issues](https://github.com/ChiNhan-Ng/mdex/issues) · [English](./)
+Ngày hiệu lực: 01/12/2026 · Nhà phát hành: LoveMyApp · Liên hệ: [GitHub Issues](https://github.com/ChiNhan-Ng/mdex/issues) · [English](./) · [日本語](ja)
 
 ## 1. Tóm tắt
 
