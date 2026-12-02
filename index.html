@@ -1,0 +1,233 @@
+---
+layout: null
+title: MdEX - MarkdownEx
+permalink: /
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MdEX - MarkdownEx: read, annotate and write Markdown on Windows</title>
+<meta name="description" content="MdEX is a Windows app for reading, annotating and writing Markdown files. Reading is free forever. Comments live beside your file, which never changes, and your tools can read and answer them through mdex-cli.">
+<link rel="stylesheet" href="assets/site.css?v=e917a8bf">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="./" aria-label="MdEX"><span class="brand-mark" aria-hidden="true">M↓</span> MdEX</a>
+  <nav aria-label="Site">
+    <a href="#workflow">For your tools</a>
+    <a href="#free">What is free</a>
+    <a href="privacy/">Privacy policy</a>
+    <a href="https://github.com/ChiNhan-Ng/mdex/issues">Support</a>
+    <span class="langs"><a href="./" aria-current="page" lang="en">English</a><a href="vi/" lang="vi">Tiếng Việt</a><a href="ja/" lang="ja">日本語</a></span>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="hero-text">
+    <h1>Read, annotate and write Markdown on Windows</h1>
+    <p class="lede">Double-click a <code>.md</code> file and you are reading it. <mark class="m-b">Highlight</mark> terms, <mark class="m-y">comment</mark> on a passage, reply and tag. Your Markdown file does not change by a single byte.</p>
+    <p class="lede2">Scripts and AI assistants can read those comments and answer them through the <code>mdex-cli</code> command. <a href="#workflow">See a review loop with Claude Code</a></p>
+    <p class="status">Coming to the Microsoft Store. <mark class="m-g">Reading is free</mark>, forever, with no account and no ads.</p>
+  </div>
+  <aside class="pins" aria-label="Terms highlighted on this page">
+    <p class="pins-title">Pinned on this page</p>
+    <ul>
+      <li><span class="sw m-g"></span><span>free</span><span class="n" data-count="m-g"></span></li>
+      <li><span class="sw m-b"></span><span>highlight</span><span class="n" data-count="m-b"></span></li>
+      <li><span class="sw m-y"></span><span>comment</span><span class="n" data-count="m-y"></span></li>
+    </ul>
+    <p class="pins-note">This is how MdEX pins search terms: each keeps its color everywhere in the document.</p>
+  </aside>
+  <figure class="shot hero-shot">
+    <img src="assets/shots/en/02-split.png?v=8788346c" width="1280" height="720" alt="MdEX with two documents side by side, pinned search terms on the left and the comment sidebar on the right">
+  </figure>
+</section>
+
+<section class="feature" id="read">
+  <div class="copy">
+    <h2>Reading is the part that stays <mark class="m-g">free</mark></h2>
+    <p>CommonMark and GitHub-flavored Markdown: tables, task lists, footnotes, front matter, highlighted code, KaTeX math and callouts. Outline, zoom, printing and search are included, and so are Mermaid diagrams, WaveDrom timing diagrams and SVG images.</p>
+    <p>Images from the internet stay blocked until you allow them.</p>
+  </div>
+  <figure class="shot">
+    <img loading="lazy" src="assets/shots/en/01-view.png?v=50fd3920" width="1280" height="720" alt="A Markdown document in reading view with an outline, a table, a formula and a diagram">
+  </figure>
+</section>
+
+<section class="feature" id="annotate">
+  <div class="copy">
+    <h2><mark class="m-y">Comment</mark> on a passage without touching the file</h2>
+    <p>Select text and write a <mark class="m-y">comment</mark>. Others can reply; threads can be tagged and marked resolved. Annotations are kept in a companion file next to the document: <code>notes.md</code> gets <code>notes.md.mdpx</code>. Send both files to share them.</p>
+    <p>If another tool edits the document, MdEX looks for each comment's place again. A comment that has lost its place is kept in its own group, never deleted.</p>
+  </div>
+  <figure class="shot">
+    <img loading="lazy" src="assets/shots/en/03-comments.png?v=1bd4d5a1" width="1280" height="720" alt="A comment thread with a reply and colored tags, open on the passage it is about">
+  </figure>
+</section>
+
+<section class="flow" id="workflow">
+  <div class="copy">
+    <h2>A <mark class="m-y">comment</mark> is data your tools can read and answer</h2>
+    <p>Every thread has an id, the exact passage it is about, its line and heading, tags, a status and its replies. The <code>mdex-cli</code> command hands all of that to any program as JSON and takes replies back, so reviewing in MdEX fits into the workflow you already have instead of living beside it.</p>
+    <p>Here is one loop, with Claude Code as the tool. Anything that can run a command works the same way: a script, a CI job, another assistant.</p>
+  </div>
+  <ol class="steps">
+    <li>
+      <div class="step-text">
+        <h3>You review in MdEX</h3>
+        <p>Read the design note and comment on the passages that need work. Tag the threads, for example <code>todo</code> or <code>question</code>, so they can be sorted later.</p>
+      </div>
+      <figure class="shot"><img loading="lazy" src="assets/shots/en/03-comments.png?v=1bd4d5a1" width="1280" height="720" alt="A reviewer's comment thread on a passage of the document"></figure>
+    </li>
+    <li>
+      <div class="step-text">
+        <h3>Claude Code reads the open threads</h3>
+        <p>You ask in plain words. Claude Code runs the export and gets each open thread with the quoted passage, line and heading, so it knows exactly which sentence a comment is about.</p>
+      </div>
+      <pre class="term" aria-label="Prompt and command"><code><span class="o">You:</span> Read the open comments on docs/design-note.md with mdex-cli,
+     fix what they ask for, and reply to each thread.
+
+<span class="p">$</span> mdex-cli comments export docs/design-note.md --open-only</code></pre>
+    </li>
+    <li>
+      <div class="step-text">
+        <h3>It does the work and answers each thread</h3>
+        <p>After editing the code or the document, it writes one reply per thread and imports them under its own author name. Each operation can carry an id, so running the same batch twice adds nothing twice.</p>
+      </div>
+      <pre class="term" aria-label="Replies file and command"><code><span class="o">replies.json</span>
+{ "format": 1, "ops": [
+  { "op": "reply", "thread": "&lt;id&gt;", "opId": "r-1",
+    "body": "Fixed: the figure now covers the whole quarter." },
+  { "op": "tag", "thread": "&lt;id&gt;", "tags": ["done"] }
+] }
+
+<span class="p">$</span> mdex-cli comments import docs/design-note.md --from replies.json --author "Claude Code"</code></pre>
+    </li>
+    <li>
+      <div class="step-text">
+        <h3>You check the answers where you left the questions</h3>
+        <p>The replies appear in the open MdEX window within a second, under the name "Claude Code". If the document itself was edited, MdEX reloads it and finds each comment's place again. Resolve the thread, or reply and run the loop once more.</p>
+      </div>
+      <figure class="shot"><img loading="lazy" src="assets/shots/en/12-cli-reply.png?v=0405bbff" width="1280" height="720" alt="The comment sidebar in MdEX showing a reply from Claude Code under the reviewer's thread, with a new "done" tag"></figure>
+    </li>
+  </ol>
+  <div class="guard">
+    <h3>What the command can and cannot do</h3>
+    <ul>
+      <li>It is off until you turn it on in Settings.</li>
+      <li>It can add comments, replies and tags, and resolve or reopen a thread. It cannot edit or delete anything.</li>
+      <li>It never changes your <code>.md</code> file and uses no network.</li>
+      <li>It does not open password-protected annotations.</li>
+      <li>It works whether MdEX is open or closed.</li>
+      <li>Reading comments is <mark class="m-g">free</mark>; adding them needs the trial or the Full version.</li>
+    </ul>
+    <p>To teach an assistant the commands, one line in its instructions is enough: <code>Run "mdex-cli guide" to learn how to read and answer MdEX comments.</code></p>
+  </div>
+</section>
+
+<section class="feature" id="search">
+  <div class="copy">
+    <h2><mark class="m-b">Highlight</mark> several terms at once, in one file or many</h2>
+    <p>Pin a search term and it keeps its color while you look for the next one. Search with case, whole word, regular expressions, or ignoring Vietnamese accents.</p>
+    <p>Search a whole folder or your recent files: each result opens in a pane beside the document, at the right place.</p>
+  </div>
+  <figure class="shot">
+    <img loading="lazy" src="assets/shots/en/04-grep.png?v=701e0baa" width="1280" height="720" alt="Search results from many files in the sidebar, with the matching file open in a second pane">
+  </figure>
+</section>
+
+<section class="feature" id="write">
+  <div class="copy">
+    <h2>Write with the source and the result side by side</h2>
+    <p>Code view and Live view in four layouts, a formatting toolbar, table editing, find and replace, and snippets for tables, callouts, math, diagrams and charts. Paste an image and it is saved in a folder beside the file.</p>
+    <p>Unsaved work is backed up, so it can be recovered after a sudden shutdown.</p>
+  </div>
+  <figure class="shot">
+    <img loading="lazy" src="assets/shots/en/05-edit.png?v=77e06a48" width="1280" height="720" alt="Edit mode with Markdown source on the left, live preview on the right and the snippet sidebar">
+  </figure>
+</section>
+
+<section class="pair" id="charts">
+  <div class="copy">
+    <h2>Charts and diagrams from text</h2>
+    <p>Python code in a <code>matplotlib</code> block runs when you press Run, in a built-in engine that has no network and cannot read your files. Nothing runs on its own when a document opens.</p>
+  </div>
+  <figure class="shot">
+    <img loading="lazy" src="assets/shots/en/06-charts.png?v=f7db970e" width="1280" height="720" alt="A signal timing chart and a bar chart drawn by Matplotlib inside the document">
+    <figcaption>Matplotlib, from a code block</figcaption>
+  </figure>
+  <figure class="shot">
+    <img loading="lazy" src="assets/shots/en/07-diagrams.png?v=15e564ed" width="1280" height="720" alt="A timing diagram, a vector image and a sequence diagram in one document">
+    <figcaption>Mermaid, WaveDrom and SVG</figcaption>
+  </figure>
+</section>
+
+<section class="pair" id="export">
+  <div class="copy">
+    <h2>Make it yours, then hand it over</h2>
+    <p>Extra themes, fonts, line spacing, an accent color and your own CSS. Export to PDF with a table of contents, to Word, or to HTML, optionally with highlights and comments.</p>
+  </div>
+  <figure class="shot">
+    <img loading="lazy" src="assets/shots/en/08-themes.png?v=505a280c" width="1280" height="720" alt="The same document in a dark theme">
+    <figcaption>One of the dark themes</figcaption>
+  </figure>
+  <figure class="shot">
+    <img loading="lazy" src="assets/shots/en/09-export.png?v=219a41cf" width="1280" height="720" alt="The export dialog with PDF, Word and HTML options">
+    <figcaption>Export to PDF, Word or HTML</figcaption>
+  </figure>
+</section>
+
+<section class="free" id="free">
+  <h2>What is <mark class="m-g">free</mark>, and what the one purchase adds</h2>
+  <p class="free-lede">Every feature is open for 15 days from the first launch, with no sign-in and no payment details. Nothing is charged automatically. After that, one optional purchase through the Microsoft Store keeps the right-hand column; there is no subscription.</p>
+  <div class="cols">
+    <div>
+      <h3><mark class="m-g">Free</mark> forever</h3>
+      <ul>
+        <li>Opening and reading any number of files</li>
+        <li>Math, code, diagrams and charts in the reading view</li>
+        <li>Search in one file or many files</li>
+        <li>Up to 6 panes, synced scrolling, several windows</li>
+        <li>Outline, zoom, printing, session restore</li>
+        <li>Viewing the comments and highlights a file already has</li>
+        <li>English, Vietnamese and Japanese interface</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Full version, bought once</h3>
+      <ul>
+        <li>Editing and saving, templates and snippets</li>
+        <li>Writing, changing and resolving comments</li>
+        <li>Pinning and coloring highlighted terms</li>
+        <li>A password on a file's annotations</li>
+        <li>Export to PDF, Word and HTML</li>
+        <li>Extra themes, fonts, custom CSS, title bar art</li>
+        <li>Adding comments and replies through <code>mdex-cli</code></li>
+      </ul>
+    </div>
+  </div>
+  <p class="free-note">The end of the trial never removes an annotation, and your <code>.md</code> files stay plain text that opens in any editor.</p>
+</section>
+
+<section class="private" id="private">
+  <h2>Private by construction</h2>
+  <p>MdEX has no account of its own and no telemetry, and it does not send the content of your files anywhere. Reading and writing work offline. The network is used only when you allow remote images, or when the Microsoft Store checks the license and handles a purchase.</p>
+  <p><a href="privacy/">Read the privacy policy</a></p>
+</section>
+</main>
+
+<footer class="foot">
+  <p>MdEX - MarkdownEx is published by LoveMyApp for Windows 10 and Windows 11.</p>
+  <p><a href="privacy/">Privacy policy</a> <a href="https://github.com/ChiNhan-Ng/mdex/issues">Support</a></p>
+</footer>
+<script>
+document.querySelectorAll('[data-count]').forEach(function (el) {
+  el.textContent = document.querySelectorAll('main mark.' + el.dataset.count).length;
+});
+</script>
+</body>
+</html>

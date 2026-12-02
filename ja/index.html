@@ -1,0 +1,233 @@
+---
+layout: null
+title: MdEX - MarkdownEx
+permalink: /ja/
+---
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MdEX - MarkdownEx: Windows で Markdown を読む、注釈を付ける、書く</title>
+<meta name="description" content="MdEX は、Markdown ファイルを読み、注釈を付け、書くための Windows アプリです。閲覧はずっと無料です。コメントはファイルの隣に保存され、ファイル自体は変更されません。ほかのツールは mdex-cli でコメントを読み、返信できます。">
+<link rel="stylesheet" href="../assets/site.css?v=e917a8bf">
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+  <a class="brand" href="./" aria-label="MdEX"><span class="brand-mark" aria-hidden="true">M↓</span> MdEX</a>
+  <nav aria-label="サイト">
+    <a href="#workflow">ツール連携</a>
+    <a href="#free">無料の範囲</a>
+    <a href="../privacy/ja">プライバシーポリシー</a>
+    <a href="https://github.com/ChiNhan-Ng/mdex/issues">サポート</a>
+    <span class="langs"><a href=".././" lang="en">English</a><a href="../vi/" lang="vi">Tiếng Việt</a><a href="../ja/" aria-current="page" lang="ja">日本語</a></span>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="hero-text">
+    <h1>Windows で Markdown を読む、注釈を付ける、書く</h1>
+    <p class="lede"><code>.md</code> ファイルをダブルクリックすれば、すぐに読めます。語句を<mark class="m-b">ハイライト</mark>し、文章に<mark class="m-y">コメント</mark>を付け、返信し、タグを付けられます。Markdown ファイルは 1 バイトも変わりません。</p>
+    <p class="lede2">スクリプトや AI アシスタントは、<code>mdex-cli</code> コマンドでそのコメントを読み、返信できます。 <a href="#workflow">Claude Code を使ったレビューの流れを見る</a></p>
+    <p class="status">Microsoft Store で公開予定です。<mark class="m-g">閲覧は無料</mark>で、期限はありません。アカウントも広告もありません。</p>
+  </div>
+  <aside class="pins" aria-label="このページでハイライトされている語句">
+    <p class="pins-title">このページでピン留め中</p>
+    <ul>
+      <li><span class="sw m-g"></span><span>無料</span><span class="n" data-count="m-g"></span></li>
+      <li><span class="sw m-b"></span><span>ハイライト</span><span class="n" data-count="m-b"></span></li>
+      <li><span class="sw m-y"></span><span>コメント</span><span class="n" data-count="m-y"></span></li>
+    </ul>
+    <p class="pins-note">MdEX は検索語をこのようにピン留めします。語句ごとに、文書のどこでも同じ色が付きます。</p>
+  </aside>
+  <figure class="shot hero-shot">
+    <img src="../assets/shots/ja/02-split.png?v=3aefa76c" width="1280" height="720" alt="2 つの文書を並べた MdEX。左にピン留めした検索語、右にコメントのサイドバー">
+  </figure>
+</section>
+
+<section class="feature" id="read">
+  <div class="copy">
+    <h2>読む機能はずっと<mark class="m-g">無料</mark>です</h2>
+    <p>CommonMark と GitHub 形式の Markdown に対応しています。表、タスクリスト、脚注、フロントマター、色分けされたコード、KaTeX の数式、コールアウトを表示できます。アウトライン、ズーム、印刷、検索も含まれ、Mermaid の図、WaveDrom のタイミング図、SVG 画像も表示できます。</p>
+    <p>インターネット上の画像は、許可するまでブロックされます。</p>
+  </div>
+  <figure class="shot">
+    <img loading="lazy" src="../assets/shots/ja/01-view.png?v=0c7db5e9" width="1280" height="720" alt="アウトライン、表、数式、図のある Markdown 文書の閲覧画面">
+  </figure>
+</section>
+
+<section class="feature" id="annotate">
+  <div class="copy">
+    <h2>ファイルに触れずに、文章に<mark class="m-y">コメント</mark>を付ける</h2>
+    <p>文章を選択して<mark class="m-y">コメント</mark>を書きます。ほかの人が返信でき、スレッドにはタグを付けたり、解決済みにしたりできます。注釈は文書の隣の付属ファイルに保存されます。<code>notes.md</code> には <code>notes.md.mdpx</code> が作られます。両方のファイルを送れば、注釈を共有できます。</p>
+    <p>ほかのツールが文書を編集した場合、MdEX は各コメントの位置を探し直します。位置を見失ったコメントは専用のグループに残り、削除されることはありません。</p>
+  </div>
+  <figure class="shot">
+    <img loading="lazy" src="../assets/shots/ja/03-comments.png?v=7a4099f6" width="1280" height="720" alt="返信と色付きのタグがあるコメントのスレッド。対象の文章の上に開いています">
+  </figure>
+</section>
+
+<section class="flow" id="workflow">
+  <div class="copy">
+    <h2><mark class="m-y">コメント</mark>は、ツールが読んで返信できるデータです</h2>
+    <p>各スレッドには、ID、対象の文章そのもの、行と見出し、タグ、状態、返信があります。<code>mdex-cli</code> コマンドは、これらすべてを JSON としてどのプログラムにも渡し、返信を受け取ります。そのため、MdEX でのレビューは、いまお使いのワークフローの外ではなく、その中に組み込めます。</p>
+    <p>ここでは、Claude Code をツールとした一例を紹介します。コマンドを実行できるものなら、スクリプトでも、CI のジョブでも、ほかのアシスタントでも、同じように使えます。</p>
+  </div>
+  <ol class="steps">
+    <li>
+      <div class="step-text">
+        <h3>MdEX でレビューする</h3>
+        <p>設計メモを読み、直したい文章にコメントを付けます。あとで絞り込めるように、スレッドに <code>todo</code> や <code>question</code> などのタグを付けます。</p>
+      </div>
+      <figure class="shot"><img loading="lazy" src="../assets/shots/ja/03-comments.png?v=7a4099f6" width="1280" height="720" alt="文書の一節に付けたレビュー担当者のコメントスレッド"></figure>
+    </li>
+    <li>
+      <div class="step-text">
+        <h3>Claude Code が未解決のスレッドを読む</h3>
+        <p>ふだんの言葉で頼みます。Claude Code はエクスポートを実行し、未解決の各スレッドを、引用された文章、行、見出しとともに受け取ります。そのため、コメントがどの文について書かれたものかを正確に把握できます。</p>
+      </div>
+      <pre class="term" aria-label="依頼文とコマンド"><code><span class="o">あなた:</span> mdex-cli で docs/design-note.md の未解決のコメントを読み、
+        指摘を反映して、各スレッドに返信してください。
+
+<span class="p">$</span> mdex-cli comments export docs/design-note.md --open-only</code></pre>
+    </li>
+    <li>
+      <div class="step-text">
+        <h3>作業して、各スレッドに返信する</h3>
+        <p>コードや文書を編集したあと、スレッドごとに返信を 1 件書き、自分の作成者名でインポートします。操作ごとに ID を付けられるので、同じ内容を 2 回実行しても重複して追加されません。</p>
+      </div>
+      <pre class="term" aria-label="返信ファイルとコマンド"><code><span class="o">replies.json</span>
+{ "format": 1, "ops": [
+  { "op": "reply", "thread": "&lt;id&gt;", "opId": "r-1",
+    "body": "修正しました。数値は四半期全体を対象にしています。" },
+  { "op": "tag", "thread": "&lt;id&gt;", "tags": ["対応済み"] }
+] }
+
+<span class="p">$</span> mdex-cli comments import docs/design-note.md --from replies.json --author "Claude Code"</code></pre>
+    </li>
+    <li>
+      <div class="step-text">
+        <h3>質問を書いた場所で、返信を確認する</h3>
+        <p>返信は、開いている MdEX のウィンドウに 1 秒以内に、「Claude Code」という名前で表示されます。文書そのものが編集された場合、MdEX は文書を読み込み直し、各コメントの位置を探し直します。スレッドを解決済みにするか、返信してもう一度同じ流れを回します。</p>
+      </div>
+      <figure class="shot"><img loading="lazy" src="../assets/shots/ja/12-cli-reply.png?v=abf94dc4" width="1280" height="720" alt="MdEX のコメントのサイドバー。レビュー担当者のスレッドの下に Claude Code の返信と新しいタグ「対応済み」が表示されています"></figure>
+    </li>
+  </ol>
+  <div class="guard">
+    <h3>このコマンドでできること、できないこと</h3>
+    <ul>
+      <li>[設定] でオンにするまで、コマンドはオフです。</li>
+      <li>コメント、返信、タグの追加と、スレッドの解決・再開ができます。編集と削除はできません。</li>
+      <li><code>.md</code> ファイルを変更することはなく、ネットワークも使いません。</li>
+      <li>パスワードで保護された注釈は開きません。</li>
+      <li>MdEX が開いていても閉じていても動作します。</li>
+      <li>コメントの読み取りは<mark class="m-g">無料</mark>です。追加には、試用中であるか完全版が必要です。</li>
+    </ul>
+    <p>アシスタントにコマンドを教えるには、指示に次の 1 行を加えるだけで十分です。 <code>Run "mdex-cli guide" to learn how to read and answer MdEX comments.</code></p>
+  </div>
+</section>
+
+<section class="feature" id="search">
+  <div class="copy">
+    <h2>複数の語句を同時に<mark class="m-b">ハイライト</mark>。1 つのファイルでも、多くのファイルでも</h2>
+    <p>検索語をピン留めすると、次の語句を探している間も色が残ります。大文字と小文字の区別、単語単位、正規表現、ベトナム語の声調記号を無視した検索ができます。</p>
+    <p>フォルダー全体や最近使ったファイルを検索できます。結果は、文書の隣のペインに、該当する位置で開きます。</p>
+  </div>
+  <figure class="shot">
+    <img loading="lazy" src="../assets/shots/ja/04-grep.png?v=ce7c8e73" width="1280" height="720" alt="サイドバーに表示された複数ファイルの検索結果と、2 つ目のペインに開いた該当ファイル">
+  </figure>
+</section>
+
+<section class="feature" id="write">
+  <div class="copy">
+    <h2>ソースと結果を並べて書く</h2>
+    <p>コードビューとライブビューを 4 種類のレイアウトで使えます。書式ツールバー、表の編集、検索と置換のほか、表、コールアウト、数式、図、グラフのスニペットがあります。画像を貼り付けると、ファイルの隣のフォルダーに保存されます。</p>
+    <p>保存していない内容はバックアップされるので、突然の終了のあとでも復元できます。</p>
+  </div>
+  <figure class="shot">
+    <img loading="lazy" src="../assets/shots/ja/05-edit.png?v=0c3e78b8" width="1280" height="720" alt="左に Markdown のソース、右にライブプレビュー、スニペットのサイドバーを表示した編集画面">
+  </figure>
+</section>
+
+<section class="pair" id="charts">
+  <div class="copy">
+    <h2>文字から作るグラフと図</h2>
+    <p><code>matplotlib</code> ブロックの Python コードは、[実行] を押したときに、内蔵のエンジンで実行されます。このエンジンにはネットワークがなく、お使いのファイルも読めません。文書を開いただけで何かが実行されることはありません。</p>
+  </div>
+  <figure class="shot">
+    <img loading="lazy" src="../assets/shots/ja/06-charts.png?v=7d91092a" width="1280" height="720" alt="Matplotlib が文書の中に描いた信号のタイミング図と棒グラフ">
+    <figcaption>コードブロックから描く Matplotlib のグラフ</figcaption>
+  </figure>
+  <figure class="shot">
+    <img loading="lazy" src="../assets/shots/ja/07-diagrams.png?v=c5ad462a" width="1280" height="720" alt="タイミング図、ベクター画像、シーケンス図を含む 1 つの文書">
+    <figcaption>Mermaid、WaveDrom、SVG</figcaption>
+  </figure>
+</section>
+
+<section class="pair" id="export">
+  <div class="copy">
+    <h2>好みに合わせて整え、そのまま渡す</h2>
+    <p>追加のテーマ、フォント、行間、アクセントカラー、独自の CSS を使えます。目次付きの PDF、Word、HTML にエクスポートでき、ハイライトとコメントを含めることもできます。</p>
+  </div>
+  <figure class="shot">
+    <img loading="lazy" src="../assets/shots/ja/08-themes.png?v=57f294a7" width="1280" height="720" alt="同じ文書をダークテーマで表示した画面">
+    <figcaption>ダークテーマの 1 つ</figcaption>
+  </figure>
+  <figure class="shot">
+    <img loading="lazy" src="../assets/shots/ja/09-export.png?v=624f019e" width="1280" height="720" alt="PDF、Word、HTML を選べるエクスポートのダイアログ">
+    <figcaption>PDF、Word、HTML にエクスポート</figcaption>
+  </figure>
+</section>
+
+<section class="free" id="free">
+  <h2><mark class="m-g">無料</mark>の範囲と、1 回の購入で加わるもの</h2>
+  <p class="free-lede">最初の起動から 15 日間は、すべての機能を使えます。サインインも支払い情報も必要ありません。自動的に課金されることはありません。その後は、Microsoft Store での 1 回限りの任意の購入で、右の列の機能を使い続けられます。サブスクリプションはありません。</p>
+  <div class="cols">
+    <div>
+      <h3>ずっと<mark class="m-g">無料</mark></h3>
+      <ul>
+        <li>ファイルを開いて読む(数の制限なし)</li>
+        <li>閲覧画面での数式、コード、図、グラフ</li>
+        <li>1 つのファイル、または複数のファイルの検索</li>
+        <li>最大 6 ペイン、スクロールの同期、複数のウィンドウ</li>
+        <li>アウトライン、ズーム、印刷、セッションの復元</li>
+        <li>ファイルにすでにあるコメントとハイライトの表示</li>
+        <li>英語、ベトナム語、日本語の画面</li>
+      </ul>
+    </div>
+    <div>
+      <h3>完全版(1 回限りの購入)</h3>
+      <ul>
+        <li>編集と保存、テンプレート、スニペット</li>
+        <li>コメントの作成、変更、解決</li>
+        <li>検索語のピン留めと色の指定</li>
+        <li>ファイルの注釈へのパスワード設定</li>
+        <li>PDF、Word、HTML へのエクスポート</li>
+        <li>追加のテーマ、フォント、カスタム CSS、タイトルバーの模様</li>
+        <li><code>mdex-cli</code> によるコメントと返信の追加</li>
+      </ul>
+    </div>
+  </div>
+  <p class="free-note">試用が終了しても注釈が削除されることはありません。<code>.md</code> ファイルはプレーンテキストのままで、どのエディターでも開けます。</p>
+</section>
+
+<section class="private" id="private">
+  <h2>仕組みからプライベート</h2>
+  <p>MdEX には独自のアカウントもテレメトリ機能もなく、ファイルの内容をどこにも送信しません。閲覧と編集はオフラインで行えます。ネットワークを使うのは、リモート画像を許可したときと、Microsoft Store がライセンスを確認して購入を処理するときだけです。</p>
+  <p><a href="../privacy/ja">プライバシーポリシーを読む</a></p>
+</section>
+</main>
+
+<footer class="foot">
+  <p>MdEX - MarkdownEx は、LoveMyApp が Windows 10 と Windows 11 向けに発行しています。</p>
+  <p><a href="../privacy/ja">プライバシーポリシー</a> <a href="https://github.com/ChiNhan-Ng/mdex/issues">サポート</a></p>
+</footer>
+<script>
+document.querySelectorAll('[data-count]').forEach(function (el) {
+  el.textContent = document.querySelectorAll('main mark.' + el.dataset.count).length;
+});
+</script>
+</body>
+</html>

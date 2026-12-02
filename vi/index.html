@@ -1,0 +1,233 @@
+---
+layout: null
+title: MdEX - MarkdownEx
+permalink: /vi/
+---
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MdEX - MarkdownEx: đọc, chú thích và viết Markdown trên Windows</title>
+<meta name="description" content="MdEX là ứng dụng Windows để đọc, chú thích và viết file Markdown. Đọc miễn phí mãi mãi. Comment nằm cạnh file của bạn, file không hề bị sửa, và các công cụ khác đọc và trả lời comment được qua mdex-cli.">
+<link rel="stylesheet" href="../assets/site.css?v=e917a8bf">
+</head>
+<body>
+<a class="skip" href="#main">Tới nội dung chính</a>
+<header class="top">
+  <a class="brand" href="./" aria-label="MdEX"><span class="brand-mark" aria-hidden="true">M↓</span> MdEX</a>
+  <nav aria-label="Trang">
+    <a href="#workflow">Cho công cụ của bạn</a>
+    <a href="#free">Phần miễn phí</a>
+    <a href="../privacy/vi">Chính sách quyền riêng tư</a>
+    <a href="https://github.com/ChiNhan-Ng/mdex/issues">Hỗ trợ</a>
+    <span class="langs"><a href=".././" lang="en">English</a><a href="../vi/" aria-current="page" lang="vi">Tiếng Việt</a><a href="../ja/" lang="ja">日本語</a></span>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="hero-text">
+    <h1>Đọc, chú thích và viết Markdown trên Windows</h1>
+    <p class="lede">Nhấp đúp một file <code>.md</code> là đọc được ngay. <mark class="m-b">Tô màu</mark> từ khóa, viết <mark class="m-y">comment</mark> vào một đoạn văn, trả lời và gắn nhãn. File Markdown của bạn không đổi dù chỉ một byte.</p>
+    <p class="lede2">Script và trợ lý AI đọc được các comment đó và trả lời qua lệnh <code>mdex-cli</code>. <a href="#workflow">Xem một vòng review với Claude Code</a></p>
+    <p class="status">Sắp có trên Microsoft Store. <mark class="m-g">Đọc miễn phí</mark> mãi mãi, không cần tài khoản, không quảng cáo.</p>
+  </div>
+  <aside class="pins" aria-label="Các từ được tô màu trên trang này">
+    <p class="pins-title">Đã ghim trên trang này</p>
+    <ul>
+      <li><span class="sw m-g"></span><span>miễn phí</span><span class="n" data-count="m-g"></span></li>
+      <li><span class="sw m-b"></span><span>tô màu</span><span class="n" data-count="m-b"></span></li>
+      <li><span class="sw m-y"></span><span>comment</span><span class="n" data-count="m-y"></span></li>
+    </ul>
+    <p class="pins-note">MdEX ghim từ khóa tìm kiếm theo cách này: mỗi từ giữ một màu ở mọi chỗ trong tài liệu.</p>
+  </aside>
+  <figure class="shot hero-shot">
+    <img src="../assets/shots/vi/02-split.png?v=129a2021" width="1280" height="720" alt="MdEX với hai tài liệu cạnh nhau, các từ khóa đã ghim ở bên trái và sidebar comment ở bên phải">
+  </figure>
+</section>
+
+<section class="feature" id="read">
+  <div class="copy">
+    <h2>Phần đọc luôn <mark class="m-g">miễn phí</mark></h2>
+    <p>CommonMark và Markdown kiểu GitHub: bảng, danh sách việc, chú thích cuối trang, front matter, mã có tô màu, công thức KaTeX và callout. Mục lục, thu phóng, in và tìm kiếm đều có sẵn, cùng với sơ đồ Mermaid, giản đồ thời gian WaveDrom và ảnh SVG.</p>
+    <p>Ảnh từ internet bị chặn cho tới khi bạn cho phép.</p>
+  </div>
+  <figure class="shot">
+    <img loading="lazy" src="../assets/shots/vi/01-view.png?v=d30f4943" width="1280" height="720" alt="Một tài liệu Markdown ở chế độ đọc, có mục lục, bảng, công thức và sơ đồ">
+  </figure>
+</section>
+
+<section class="feature" id="annotate">
+  <div class="copy">
+    <h2>Viết <mark class="m-y">comment</mark> vào đoạn văn mà không đụng tới file</h2>
+    <p>Chọn một đoạn chữ rồi viết <mark class="m-y">comment</mark>. Người khác trả lời được; mỗi thread gắn nhãn được và đánh dấu đã xử lý được. Chú thích nằm trong một file đi kèm ngay cạnh tài liệu: <code>notes.md</code> có <code>notes.md.mdpx</code>. Gửi cả hai file là chia sẻ được chú thích.</p>
+    <p>Nếu một công cụ khác sửa tài liệu, MdEX tìm lại vị trí của từng comment. Comment nào mất vị trí thì được giữ trong một nhóm riêng, không bao giờ bị xóa.</p>
+  </div>
+  <figure class="shot">
+    <img loading="lazy" src="../assets/shots/vi/03-comments.png?v=b0314309" width="1280" height="720" alt="Một thread comment có trả lời và nhãn màu, mở ngay trên đoạn văn được comment">
+  </figure>
+</section>
+
+<section class="flow" id="workflow">
+  <div class="copy">
+    <h2>Mỗi <mark class="m-y">comment</mark> là dữ liệu mà công cụ của bạn đọc và trả lời được</h2>
+    <p>Mỗi thread có mã riêng, đúng đoạn văn nó nói tới, số dòng và mục, nhãn, trạng thái và các trả lời. Lệnh <code>mdex-cli</code> đưa toàn bộ những thứ đó cho bất kỳ chương trình nào dưới dạng JSON và nhận trả lời về. Nhờ vậy việc review trong MdEX nằm ngay trong quy trình bạn đang dùng, không đứng riêng bên ngoài.</p>
+    <p>Dưới đây là một vòng như thế, với Claude Code làm công cụ. Thứ gì chạy được một lệnh cũng làm được y như vậy: một script, một bước CI, một trợ lý khác.</p>
+  </div>
+  <ol class="steps">
+    <li>
+      <div class="step-text">
+        <h3>Bạn review trong MdEX</h3>
+        <p>Đọc bản thiết kế và viết comment vào những đoạn cần sửa. Gắn nhãn cho thread, ví dụ <code>todo</code> hay <code>question</code>, để sau này lọc được.</p>
+      </div>
+      <figure class="shot"><img loading="lazy" src="../assets/shots/vi/03-comments.png?v=b0314309" width="1280" height="720" alt="Thread comment của người review trên một đoạn của tài liệu"></figure>
+    </li>
+    <li>
+      <div class="step-text">
+        <h3>Claude Code đọc các thread đang mở</h3>
+        <p>Bạn yêu cầu bằng lời thường. Claude Code chạy lệnh xuất và nhận từng thread đang mở kèm đoạn văn được trích, số dòng và mục, nên nó biết chính xác comment nói về câu nào.</p>
+      </div>
+      <pre class="term" aria-label="Lời yêu cầu và lệnh"><code><span class="o">Bạn:</span> Đọc các comment đang mở của docs/design-note.md bằng mdex-cli,
+     sửa theo yêu cầu rồi trả lời từng thread.
+
+<span class="p">$</span> mdex-cli comments export docs/design-note.md --open-only</code></pre>
+    </li>
+    <li>
+      <div class="step-text">
+        <h3>Nó làm việc rồi trả lời từng thread</h3>
+        <p>Sau khi sửa mã hoặc tài liệu, nó viết một trả lời cho mỗi thread và nhập vào dưới tên tác giả của chính nó. Mỗi thao tác có thể mang một mã riêng, nên chạy cùng một lô hai lần cũng không thêm trùng.</p>
+      </div>
+      <pre class="term" aria-label="File trả lời và lệnh"><code><span class="o">replies.json</span>
+{ "format": 1, "ops": [
+  { "op": "reply", "thread": "&lt;id&gt;", "opId": "r-1",
+    "body": "Đã sửa: con số giờ tính cho cả quý." },
+  { "op": "tag", "thread": "&lt;id&gt;", "tags": ["xong"] }
+] }
+
+<span class="p">$</span> mdex-cli comments import docs/design-note.md --from replies.json --author "Claude Code"</code></pre>
+    </li>
+    <li>
+      <div class="step-text">
+        <h3>Bạn xem câu trả lời ngay tại chỗ đã hỏi</h3>
+        <p>Các trả lời hiện trong cửa sổ MdEX đang mở trong vòng một giây, dưới tên "Claude Code". Nếu chính tài liệu bị sửa, MdEX tải lại và tìm lại vị trí của từng comment. Bạn đánh dấu thread đã xử lý, hoặc trả lời tiếp và chạy thêm một vòng.</p>
+      </div>
+      <figure class="shot"><img loading="lazy" src="../assets/shots/vi/12-cli-reply.png?v=cd927725" width="1280" height="720" alt="Sidebar comment trong MdEX hiện trả lời của Claude Code ngay dưới thread của người review, kèm nhãn mới "xong""></figure>
+    </li>
+  </ol>
+  <div class="guard">
+    <h3>Lệnh làm được gì và không làm được gì</h3>
+    <ul>
+      <li>Lệnh tắt cho tới khi bạn bật trong Thiết lập.</li>
+      <li>Lệnh thêm được comment, trả lời và nhãn, đánh dấu đã xử lý hoặc mở lại một thread. Lệnh không sửa và không xóa được gì.</li>
+      <li>Lệnh không bao giờ sửa file <code>.md</code> và không dùng mạng.</li>
+      <li>Lệnh không mở chú thích có mật khẩu.</li>
+      <li>Lệnh chạy được dù MdEX đang mở hay đã đóng.</li>
+      <li>Đọc comment là <mark class="m-g">miễn phí</mark>; thêm comment cần đang dùng thử hoặc có Bản đầy đủ.</li>
+    </ul>
+    <p>Để dạy một trợ lý dùng lệnh, chỉ cần thêm một dòng vào phần chỉ dẫn của nó: <code>Run "mdex-cli guide" to learn how to read and answer MdEX comments.</code></p>
+  </div>
+</section>
+
+<section class="feature" id="search">
+  <div class="copy">
+    <h2><mark class="m-b">Tô màu</mark> nhiều từ khóa cùng lúc, trong một file hay nhiều file</h2>
+    <p>Ghim một từ khóa thì nó giữ màu trong lúc bạn tìm từ tiếp theo. Tìm có phân biệt hoa thường, nguyên từ, biểu thức chính quy, hoặc bỏ qua dấu tiếng Việt.</p>
+    <p>Tìm trong cả một thư mục hoặc trong các file mở gần đây: mỗi kết quả mở ở một pane cạnh tài liệu, đúng chỗ.</p>
+  </div>
+  <figure class="shot">
+    <img loading="lazy" src="../assets/shots/vi/04-grep.png?v=4bff5bab" width="1280" height="720" alt="Kết quả tìm trong nhiều file ở sidebar, file khớp mở ở pane thứ hai">
+  </figure>
+</section>
+
+<section class="feature" id="write">
+  <div class="copy">
+    <h2>Viết với mã nguồn và kết quả đặt cạnh nhau</h2>
+    <p>Code view và Live view với bốn kiểu bố cục, thanh định dạng, sửa bảng, tìm và thay thế, cùng các mẫu có sẵn cho bảng, callout, công thức, sơ đồ và biểu đồ. Dán một ảnh vào thì ảnh được lưu trong thư mục cạnh file.</p>
+    <p>Phần chưa lưu được sao lưu, nên khôi phục được sau khi máy tắt đột ngột.</p>
+  </div>
+  <figure class="shot">
+    <img loading="lazy" src="../assets/shots/vi/05-edit.png?v=d7d81556" width="1280" height="720" alt="Chế độ soạn thảo với mã Markdown bên trái, bản xem trực tiếp bên phải và sidebar mẫu">
+  </figure>
+</section>
+
+<section class="pair" id="charts">
+  <div class="copy">
+    <h2>Biểu đồ và sơ đồ từ chữ</h2>
+    <p>Mã Python trong khối <code>matplotlib</code> chạy khi bạn bấm Chạy, trong một bộ máy có sẵn, không có mạng và không đọc được file của bạn. Không có gì tự chạy khi mở tài liệu.</p>
+  </div>
+  <figure class="shot">
+    <img loading="lazy" src="../assets/shots/vi/06-charts.png?v=abaf13d1" width="1280" height="720" alt="Một giản đồ tín hiệu và một biểu đồ cột do Matplotlib vẽ ngay trong tài liệu">
+    <figcaption>Matplotlib, từ một khối mã</figcaption>
+  </figure>
+  <figure class="shot">
+    <img loading="lazy" src="../assets/shots/vi/07-diagrams.png?v=6def8d82" width="1280" height="720" alt="Một giản đồ thời gian, một ảnh vector và một sơ đồ tuần tự trong cùng tài liệu">
+    <figcaption>Mermaid, WaveDrom và SVG</figcaption>
+  </figure>
+</section>
+
+<section class="pair" id="export">
+  <div class="copy">
+    <h2>Chỉnh theo ý bạn, rồi gửi đi</h2>
+    <p>Thêm theme, font, giãn dòng, màu nhấn và CSS của riêng bạn. Xuất ra PDF có mục lục, ra Word hoặc HTML, tùy chọn kèm phần tô màu và comment.</p>
+  </div>
+  <figure class="shot">
+    <img loading="lazy" src="../assets/shots/vi/08-themes.png?v=39fdabf3" width="1280" height="720" alt="Cùng tài liệu đó ở một theme tối">
+    <figcaption>Một trong các theme tối</figcaption>
+  </figure>
+  <figure class="shot">
+    <img loading="lazy" src="../assets/shots/vi/09-export.png?v=8cdd13d6" width="1280" height="720" alt="Hộp thoại xuất file với các lựa chọn PDF, Word và HTML">
+    <figcaption>Xuất ra PDF, Word hoặc HTML</figcaption>
+  </figure>
+</section>
+
+<section class="free" id="free">
+  <h2>Phần nào <mark class="m-g">miễn phí</mark>, và một lần mua thêm được gì</h2>
+  <p class="free-lede">Mọi tính năng mở trong 15 ngày kể từ lần chạy đầu, không cần đăng nhập và không cần thông tin thanh toán. Không có khoản nào bị tự động trừ. Sau đó, một lần mua tùy chọn qua Microsoft Store giữ lại cột bên phải; không có thuê bao.</p>
+  <div class="cols">
+    <div>
+      <h3><mark class="m-g">Miễn phí</mark> mãi mãi</h3>
+      <ul>
+        <li>Mở và đọc bao nhiêu file cũng được</li>
+        <li>Công thức, mã, sơ đồ và biểu đồ ở chế độ đọc</li>
+        <li>Tìm trong một file hoặc nhiều file</li>
+        <li>Tới 6 pane, cuộn đồng bộ, nhiều cửa sổ</li>
+        <li>Mục lục, thu phóng, in, khôi phục phiên</li>
+        <li>Xem comment và phần tô màu mà file đã có</li>
+        <li>Giao diện tiếng Anh, tiếng Việt và tiếng Nhật</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Bản đầy đủ, mua một lần</h3>
+      <ul>
+        <li>Soạn thảo và lưu, mẫu tài liệu và mẫu chèn nhanh</li>
+        <li>Viết, sửa và đánh dấu đã xử lý comment</li>
+        <li>Ghim và chọn màu cho từ khóa</li>
+        <li>Đặt mật khẩu cho chú thích của một file</li>
+        <li>Xuất ra PDF, Word và HTML</li>
+        <li>Thêm theme, font, CSS riêng, hoa văn thanh tiêu đề</li>
+        <li>Thêm comment và trả lời qua <code>mdex-cli</code></li>
+      </ul>
+    </div>
+  </div>
+  <p class="free-note">Hết dùng thử không bao giờ xóa chú thích nào, và file <code>.md</code> của bạn vẫn là văn bản thuần, mở được bằng mọi trình soạn thảo.</p>
+</section>
+
+<section class="private" id="private">
+  <h2>Riêng tư ngay từ cách làm</h2>
+  <p>MdEX không có tài khoản riêng, không thu thập số liệu sử dụng, và không gửi nội dung file của bạn đi đâu. Đọc và viết đều chạy được khi không có mạng. Mạng chỉ được dùng khi bạn cho phép tải ảnh từ xa, hoặc khi Microsoft Store kiểm tra giấy phép và xử lý việc mua.</p>
+  <p><a href="../privacy/vi">Đọc chính sách quyền riêng tư</a></p>
+</section>
+</main>
+
+<footer class="foot">
+  <p>MdEX - MarkdownEx do LoveMyApp phát hành cho Windows 10 và Windows 11.</p>
+  <p><a href="../privacy/vi">Chính sách quyền riêng tư</a> <a href="https://github.com/ChiNhan-Ng/mdex/issues">Hỗ trợ</a></p>
+</footer>
+<script>
+document.querySelectorAll('[data-count]').forEach(function (el) {
+  el.textContent = document.querySelectorAll('main mark.' + el.dataset.count).length;
+});
+</script>
+</body>
+</html>
