@@ -6,7 +6,7 @@ permalink: /privacy/vi
 
 # Chính sách quyền riêng tư — MdEX - MarkdownEx
 
-Ngày hiệu lực: 02/12/2026 · Nhà phát hành: LoveMyApp · Liên hệ: [GitHub Issues](https://github.com/ChiNhan-Ng/mdex/issues) · [English](./) · [日本語](ja)
+Ngày hiệu lực: 03/12/2026 · Nhà phát hành: LoveMyApp · Liên hệ: [GitHub Issues](https://github.com/ChiNhan-Ng/mdex/issues) · [English](./) · [日本語](ja)
 
 ## 1. Tóm tắt
 
@@ -19,7 +19,7 @@ Ngày hiệu lực: 02/12/2026 · Nhà phát hành: LoveMyApp · Liên hệ: [Gi
 MdEX chỉ dùng mạng trong hai trường hợp:
 
 1. **Ảnh từ xa khi bạn cho phép.** Ảnh có địa chỉ internet mặc định bị chặn. Bạn có thể cho phép một lần, luôn cho phép với một file, hoặc cho phép tất cả trong Thiết lập. Khi đó ảnh được tải từ máy chủ chứa ảnh; máy chủ đó, như mọi trang web, thấy được địa chỉ IP, thông tin trình duyệt cơ bản và địa chỉ ảnh. MdEX không gửi nội dung file tới máy chủ đó. Bạn chặn lại được trong Thiết lập.
-2. **Microsoft Store.** Windows và Microsoft Store kiểm tra giấy phép, trả giá và xử lý việc mua "Bản đầy đủ". Hộp thoại mua là của Microsoft; MdEX không nhận và không lưu thông tin thanh toán, chỉ biết bạn có giấy phép hay không. Microsoft xử lý dữ liệu theo chính sách của Microsoft. Ứng dụng được cập nhật qua Microsoft Store.
+2. **Microsoft Store.** Windows và Microsoft Store kiểm tra giấy phép, trả giá và xử lý việc mua "Bản đầy đủ". Hộp thoại mua là của Microsoft; MdEX không nhận và không lưu thông tin thanh toán, chỉ biết bạn có giấy phép hay không. Microsoft xử lý dữ liệu theo chính sách của Microsoft. Ứng dụng được cập nhật qua Microsoft Store. Mỗi lần mở, MdEX hỏi Microsoft Store xem đã có bản mới chưa; MdEX chỉ nhận về số phiên bản mới và không gửi thông tin nào về bạn hay file của bạn. Bạn tắt được việc này ở Thiết lập → Giới thiệu. Khi bạn bấm đánh giá ứng dụng, hộp thoại đánh giá là của Microsoft; MdEX chỉ biết bạn đã gửi hay đã hủy, không biết số sao hay nội dung bạn viết.
 
 Dùng thử 15 ngày không cần mạng hay đăng nhập: MdEX không gửi thông tin nào để bắt đầu hay theo dõi dùng thử.
 
@@ -36,6 +36,7 @@ MdEX không gửi báo cáo lỗi, thống kê sử dụng, và không có trìn
 | Phiên làm việc | Như trên | Bố cục cửa sổ/pane, file đang mở, vị trí cuộn, zoom, thư mục và mẫu lọc tên file dùng lần cuối khi tìm nhiều file. Từ khóa tìm và kết quả không được lưu |
 | Bản sao lưu | Như trên | Nội dung chưa lưu của tài liệu, để khôi phục khi tắt đột ngột; xóa khi bạn lưu hoặc chọn "Không lưu" |
 | **Dùng thử và giấy phép** | Như trên | Thời điểm bắt đầu dùng thử; thời điểm muộn nhất ứng dụng đã thấy (để lùi đồng hồ không kéo dài dùng thử); kết quả kiểm tra giấy phép gần nhất (để dùng ngoại tuyến). Không có thông tin thanh toán |
+| Lời mời đánh giá và bản mới | Như trên | Ngày chạy đầu, số ngày bạn có mở ứng dụng, số lần đã mời đánh giá và lựa chọn của bạn; số phiên bản bạn đã chọn bỏ qua. Chỉ lưu trên máy, không gửi đi đâu |
 | Nháp bình luận | Như trên | Bình luận, trả lời đang viết hoặc đang sửa mà chưa lưu, đoạn văn bản được bình luận và đường dẫn tài liệu; xóa khi bạn lưu hoặc bỏ nháp, hoặc sau 30 ngày. Với chú thích đặt mật khẩu, nháp chỉ ở trong bộ nhớ |
 | Chú thích dự phòng | Như trên | Chú thích của file nằm trong thư mục không ghi được |
 | File đã tin cậy | Như trên | Với mỗi file tải từ internet mà bạn bấm "Tin cậy file này": đường dẫn, mã kiểm (SHA-256) của file và của file chú thích. Xóa được ở Thiết lập → Quyền riêng tư |

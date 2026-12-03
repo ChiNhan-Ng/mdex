@@ -5,7 +5,7 @@ lang: en
 
 # Privacy Policy — MdEX - MarkdownEx
 
-Effective date: 2 December 2026 · Publisher: LoveMyApp · Contact: [GitHub Issues](https://github.com/ChiNhan-Ng/mdex/issues) · [Tiếng Việt](vi) · [日本語](ja)
+Effective date: December 3, 2026 · Publisher: LoveMyApp · Contact: [GitHub Issues](https://github.com/ChiNhan-Ng/mdex/issues) · [Tiếng Việt](vi) · [日本語](ja)
 
 ## 1. Summary
 
@@ -18,7 +18,7 @@ Effective date: 2 December 2026 · Publisher: LoveMyApp · Contact: [GitHub Issu
 MdEX uses the network in only two cases:
 
 1. **Remote images, when you allow them.** Images with an internet address are blocked by default. You can allow them once, always for one file, or for all files in Settings. The image is then loaded from the server that hosts it; like any website, that server can see your IP address, basic browser information and the image address. MdEX does not send your file content to it. You can block images again in Settings.
-2. **The Microsoft Store.** Windows and the Microsoft Store check the licence, supply the price and handle the "Full version" purchase. The purchase dialog is Microsoft's; MdEX neither receives nor stores payment details and only learns whether you hold a licence. Microsoft processes data under its own policies. Updates come through the Microsoft Store.
+2. **The Microsoft Store.** Windows and the Microsoft Store check the license, supply the price and handle the "Full version" purchase. The purchase dialog is Microsoft's; MdEX neither receives nor stores payment details and only learns whether you hold a license. Microsoft processes data under its own policies. Updates come through the Microsoft Store. Each time it starts, MdEX asks the Microsoft Store whether a newer version exists; MdEX receives only the new version number and sends no information about you or your files. You can turn this off in Settings → About. When you choose to rate the app, the rating dialog is Microsoft's; MdEX only learns whether you submitted or canceled, not the stars or the text you wrote.
 
 The 15-day trial needs no network or sign-in: MdEX sends nothing to start or track it.
 
@@ -30,11 +30,12 @@ MdEX sends no crash reports or usage statistics and has no updater of its own.
 
 | Data | Location | Contents |
 |---|---|---|
-| Settings | The app's private data | Theme, fonts, language, interface size, export options, recent colours, recent comment tags (up to 50, used as suggestions; not recorded from password-protected annotations), the colours you give to tags (the tag is kept as a hash, not as text), your display name for comments if you set one, your custom CSS and its path, your title bar art choice and a reduced copy of the picture you chose for it, when the licence notice was last closed, paths of files allowed to load remote images, folders you recently searched in (up to 8), whether the `mdex-cli` command is turned on |
+| Settings | The app's private data | Theme, fonts, language, interface size, export options, recent colors, recent comment tags (up to 50, used as suggestions; not recorded from password-protected annotations), the colors you give to tags (the tag is kept as a hash, not as text), your display name for comments if you set one, your custom CSS and its path, your title bar art choice and a reduced copy of the picture you chose for it, when the license notice was last closed, paths of files allowed to load remote images, folders you recently searched in (up to 8), whether the `mdex-cli` command is turned on |
 | Recent files | Same | Path, name, last opened, scroll position, last mode, pins |
 | Session | Same | Window/pane layout, open files, scroll positions, zoom, the folder and file-name filter last used to search many files. Search terms and results are not stored |
 | Backups | Same | Unsaved document content, for recovery after a sudden shutdown; removed when you save or choose "Don't save" |
-| **Trial and licence** | Same | When the trial started; the latest time the app has seen (so turning the clock back does not extend the trial); the last licence check result (for offline use). No payment details |
+| **Trial and license** | Same | When the trial started; the latest time the app has seen (so turning the clock back does not extend the trial); the last license check result (for offline use). No payment details |
+| Rating invitation and updates | Same | The first day the app ran, the number of days you opened it, how many times you were invited to rate and what you chose; the version number you chose to skip. Kept on your PC only and sent nowhere |
 | Comment drafts | Same | Comments and replies you are writing or editing but have not saved, the commented text, and the document path; removed when you save or discard the draft, or after 30 days. For password-protected annotations, drafts stay in memory only |
 | Fallback annotations | Same | Annotations for files in folders that cannot be written to |
 | Trusted files | Same | For each file from the internet for which you chose "Trust this file": its path and a checksum (SHA-256) of the file and of its annotation file. Can be cleared in Settings → Privacy |
@@ -42,7 +43,7 @@ MdEX sends no crash reports or usage statistics and has no updater of its own.
 | Matplotlib chart results | Same | The figures and text produced by the code in a `matplotlib` block when you press Run, so that reopening does not run it again (up to 200 MB). The code runs on your PC, in an isolated environment without network. Can be deleted in Settings → Display |
 | `mdex-cli` log | Same | For each time another program runs the `mdex-cli` command: the time, the command, the document path, how many operations were applied, skipped and rejected, whether it was a dry run, the exit code, and a short error code if the command failed. No comment content. The latest 500 entries are kept. Can be cleared in Settings → General |
 | WebView2 data | Same | Technical data and cache of the display component |
-| **`.mdpx` file** | Next to the `.md` file (can be hidden in Settings) | Pinned terms, colours, comments and replies, each writer's display name (if they set one), comment tags, and text excerpts used to find a comment's place again; for changes made through `mdex-cli`, a hash of each operation's identifier and the time it was applied (up to 1,000), so that running the same command again does not add the same item twice |
+| **`.mdpx` file** | Next to the `.md` file (can be hidden in Settings) | Pinned terms, colors, comments and replies, each writer's display name (if they set one), comment tags, and text excerpts used to find a comment's place again; for changes made through `mdex-cli`, a hash of each operation's identifier and the time it was applied (up to 1,000), so that running the same command again does not add the same item twice |
 | Images you paste/drop | An `assets` folder beside the `.md` file (name configurable) | Images you deliberately add |
 | Files you save or export | Where you choose | `.md`, PDF, DOCX, HTML |
 
