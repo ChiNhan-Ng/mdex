@@ -50,6 +50,9 @@ p { margin: 0.9rem 0 0; max-width: var(--text); }
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) 17rem; gap: 2rem 3rem; align-items: end; padding: clamp(2.5rem, 7vw, 5rem) 0 0; }
 .lede { font-size: 1.25rem; line-height: 1.5; margin-top: 1.4rem; }
 .status { color: var(--soft); }
+.cta { margin: 1.25rem 0 0; }
+.btn { display: inline-block; background: var(--blue); color: #fff; font-weight: 600; text-decoration: none; padding: 0.7rem 1.15rem; border-radius: 6px; }
+.btn:hover { background: #094aa6; }
 .pins { background: var(--sheet); border: 1px solid var(--rule); border-radius: 8px; padding: 0.9rem 1rem 1rem; font-size: 0.95rem; }
 .pins-title { margin: 0; font-weight: 600; }
 .pins ul { list-style: none; margin: 0.6rem 0 0; padding: 0; display: grid; gap: 0.4rem; }
